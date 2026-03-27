@@ -1,0 +1,33 @@
+378282246310005
+
+American Express
+
+371449635398431
+
+American Express Corporate
+
+378734493671000
+
+Australian BankCard
+
+5610591081018250
+
+Diners Club
+
+30569309025904
+
+Diners Club
+
+38520000023237
+
+Discover
+
+6011111111111117
+
+Discover
+
+6011000990139424
+
+JCB
+
+3530111333300000
